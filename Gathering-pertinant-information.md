@@ -34,7 +34,7 @@ Shooting Game Circuit
 Circuit operation
 When gun is fired, infrared bursts are received by the integrated infrared module and its output at pin 2 goes low. The resulting falling edge triggers monostable IC2 and its output (pin 3) goes high. This makes clock enable (CE) pin 13 of IC4 to go high (normally held at a low potential via resistor R8) and it starts counting. When mono pulse ends, and if the last lit LED happens to be the target LED then both inputs of NAND gate N1 become high. As a result, the output of gate N2 also goes high. This in turn switches on transistor T2; thereby the ‘HIT’ LED lights up and the buzzer also sounds. At the end of the mono pulse period (about 5 secs), decided by resistor R5 and capacitor C5, the mono IC2 is again ready to receive another trigger pulse.
 Assembly and component layout is not very critical. The circuit may be assembled on a veroboard using IC sockets. A well regulated power supply is required for powering the unit. In place of the IR transmitter it is also possible to make use of the remote control used for TVS or VCPs.
-https://www.electronicsforu.com/wp-contents/uploads/2016/03/E56_shooting-_-efy.png
+
 
 
 
