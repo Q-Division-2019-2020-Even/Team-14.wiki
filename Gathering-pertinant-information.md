@@ -12,7 +12,7 @@ The first recognized example of a game machine was unveiled by Dr. Edward Uhler 
 However, the first game system designed for commercial home use did not emerge until nearly three decades later, when Ralph Baer and his team released his prototype, the “Brown Box,” in 1967.
 
 Most gaming machines are of the reel-based type, also known as fruit, slot, or jackpot machines. 
-## Classification of gameing machine on the basese of:
+## Classification of gaming machine on the bases of:
 Category of Machine
 
 Maximum Stake
