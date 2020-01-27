@@ -7,12 +7,17 @@ A Gaming machine industry wants to create a game that could entertain children w
 |1.Should the machine be automatic or manual?|The machine should be automatic|Objective|
 |2.Machine should be fixed or portable?|The machine should be portable|Objective|
 |3.What should be the maximum weight of machine?|Less than 3 kgs|Constraint|
-|4.How many balls should be dropped per minute?|Atleast 20 balls per minute|Constraint|
+|4.How many balls should be dropped per minute?|At least 20 balls per minute|Constraint|
 |5.Should the machine be user friendly?|Yes|Objective|
-|6.What are the features are expected?|Machine should be transparent                               . It should have sensor to sense the ball|Function|
+|6.What are the features are expected?|Machine should have the indicator if the game is completed                               . It should have sensor to sense the ball|Function|
  |7.How much machine can cost?|try to make it within 2000|Constraint|
+ |8.What should be the maximum weight of the container?|Less than 2 kgs|Constraints|
+|09.What should be the maximum dimension of the ball?|dimension or size is 1.5 inch|Constraints|
+|10.Which kind of ball is used?|The plastic ball which is extremely light in weight|Constraints|
+|11.How many missed attempts are allowed in the game?|Three|Constraints|
 
-*
+
+
 ### 1.2 Basic Survey and requirements
 |Observation from surveys|Requirements |
 |-|-|
@@ -23,7 +28,6 @@ A Gaming machine industry wants to create a game that could entertain children w
 |5.Materials to be used| Materials used to build must be light weight|
  
 ### 1.3 Identifying client's objectives
-
 _Step 1:Prepare a list of design objectives .
 
 |sl.no|Objectives|
@@ -31,5 +35,47 @@ _Step 1:Prepare a list of design objectives .
 |01|Machine should be automatic|
 |02|Machine should be portable|
 |03|Machine should be user friendly|
-|04|Machine should be light weight|
+|04|Machine should be operated easily without any complexity|
 ****
+**Problem definition version 1.1**:-  Design an automatic gaming machine ,which is able to drop and catch the ball accurately,it should be portable and user friendly.
+***
+### 1.4 Identify Constraints
+_Step 1_:Prepare a design constraints.
+
+
+|sl no|Constraints|
+|-|-|
+|01|Machine should be less weighted|
+|02|Dimensions of machine 450 cubic cm|
+|03|Machine should drop at least 20 balls per minute|
+|04|Dimension of ball|
+|05|Maximum three failed attempts are allowed to continue the game|
+|06|Machine should hold one ball at a time|
+|07|Machine should be durable for 8 to 10 uses|
+|08|Cost of the machine should be within 2000 Rs|
+
+***
+**_Problem definition version 1.2_**:-Design an automatic gaming machine ,which is able to drop and catch the ball accurately,it should be portable and user friendly.Machine must not exceed the size of 400 cubic cm,should be able to catch one ball at a  time,should be able to drop 20 balls per minute,budget should continue up to 3 missed attempts,budget to build should not exceed Rs.2000 and it should work accurately and should be lighter in weight.
+
+
+***
+
+**_1.5 Establish the functions_**
+
+
+_Step 1:_Prepare a list of design functions.
+
+|Sl no|Functions|
+|-|-|
+|1|Holding the container and the ball|
+|2|Power supply |
+|3|Dropping of ball|
+|4|Catching of ball|
+|5|Sensing the ball|
+|6|Displaying number of attempts|
+|7|Displaying successful and failed number of attempts|
+|8|Movable container in the direction of the ball|
+|9|External operating device should be easily operated|
+|10|External operator should have user friendly buttons to drop the ball |
+|11|Stand of the machine should be correct|
+
