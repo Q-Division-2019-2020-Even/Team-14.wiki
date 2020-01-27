@@ -20,7 +20,7 @@ Maximum Stake
 Maximum Prize
 
 ***
-### Some gamming machines are:
+### Some gaming machines are:
 1.Infrared Electronic Shooting Game.
 
 ![](https://www.electronicsforu.com/wp-contents/uploads/2016/03/E56_shooting-_-efy.png)
