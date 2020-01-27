@@ -22,6 +22,10 @@ Maximum Prize
 ***
 ### Some gamming machines are:
 1.Infrared Electronic Shooting Game.
+
+![](https://www.electronicsforu.com/wp-contents/uploads/2016/03/E56_shooting-_-efy.png)
+
+
 Just trigger an infrared electronic gun and there goes one invisible bullet hitting the bull’s eye, if timed properly. This shooting game circuit is very simple, inexpensive and easy to construct. The game offers hours of fun and excitement.
 The target screen consists of a number of LEDs moving rapidly in a circular fashion. All the LEDs are red except one—the real target located in centre of the screen which is green. When a shot is fired by triggering the gun, all LEDs go off except one. If it happens to be the target (green LED) then you have made a hit which is indicated by lighting up of another green LED accompanied by a pleasing musical tone. After a short delay the game restarts automatic
 Infrared gun (transmitter) for this electronic game is built around IC1 timer (NE555) wired as an astable multivibrator with a centre frequency of about 35 kHz. The frequency is determined by the timing components comprising resistors R1 and R2 and capacitor C2. When push-to-on trigger switch S1 is pressed, the astable multivibrator starts modulating the infrared beam with short pulses (See output waveform). The whole circuit can be enclosed in a toy gun for giving it a professional look as illustrated in the figure. The infrared LED has to be fitted with a suitable reflector to ensure good sensitivity.
