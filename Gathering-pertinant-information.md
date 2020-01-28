@@ -123,3 +123,15 @@ Wires
 Ice cream sticks
 
 it works on this  Hordern-Richmond pricipal.
+
+
+
+
+**Table :Information collected by various sources.**
+
+
+|Sl no|Components or Parts used|-|Mechanism/Working principle identified|Links|
+|-|-|-|-|-|
+|-|Electrical |Mechanical|-|-|
+|1.Target Shooting Game|IR sensors , LEDs|Arduino board, Cardboard|Toys start spinning around . If the shooter is turned on when the toy is exactly at the centre then led is switched on making a sound and toy stops spinning provided if the target is reached exactly at the centre.|https://youtu.be/Ttyd7pXrJCE|
+|2.Memory game|Arduino UNO,Resistor,LEDs,Jumper cables|Push buttons,Breadboard|https://youtube.be/XN&a0z1gjsl|
