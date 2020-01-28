@@ -55,7 +55,7 @@ _Step 1_:Prepare a design constraints.
 |08|Cost of the machine should be within 2000 Rs|
 
 ***
-**_Problem definition version 1.2_**:-Design an automatic gaming machine ,which is able to drop and catch the ball accurately,it should be portable and user friendly.Machine must not exceed the size of 400 cubic cm,should be able to catch one ball at a  time,should be able to drop 20 balls per minute,budget should continue up to 3 missed attempts,budget to build should not exceed Rs.2000 and it should work accurately and should be lighter in weight.
+**_Problem definition version 1.2_**:-Design an automatic gaming machine ,which is able to drop and catch the ball accurately,it should be portable and user friendly.Machine must not exceed the size of 400 cubic cm,should be able to catch one ball at a  time,should be able to drop 20 balls per minute,game should continue up to 3 missed attempts,budget to build should not exceed Rs.2000 and it should work accurately and should be lighter in weight.
 
 
 ***
@@ -78,4 +78,8 @@ _Step 1:_Prepare a list of design functions.
 |9|External operating device should be easily operated|
 |10|External operator should have user friendly buttons to drop the ball |
 |11|Stand of the machine should be correct|
+***
+**_Problem definition version 1.3:-_ **Design an automatic gaming machine ,which is able to drop and catch the ball accurately,it should be portable and user friendly.Machine must not exceed the size of 400 cubic cm,should be able to catch one ball at a  time,should be able to drop 20 balls per minute,game should continue up to 3 missed attempts,budget to build should not exceed Rs.2000 and it should work accurately and should be lighter in weight.Machine should display no of attempts and should sense the ball and display successful and failed number of attempts.
+
+
 
