@@ -68,7 +68,7 @@ Step 4: Building Cardboard Enclosure.
 
 Step 5: Finish
 
-
+![](https://github.com/Q-Division-2019-2020-Even/Team-14/blob/master/Screenshot%20(3).png)
 ![](https://hackster.imgix.net/uploads/attachments/940764/FSEIUX7JOWTIPDH.gif?auto=compress&gifq=35&w=900&h=675&fit=min&fm=mp4)
 
 Mechanism:
