@@ -16,8 +16,8 @@ A Gaming machine industry wants to create a game that could entertain children w
 |10.Which kind of ball is used?|The plastic ball which is extremely light in weight|Constraints|
 |11.How many missed attempts are allowed in the game?|Three|Constraints|
 |12.Should the machine be entertaining?|Yes|Objective|
-
-
+|13.How should the machine interact with the user?|According to the user commands the machine should operate|Function|
+|14.What entertainment is expected for the users?|It should be relaxing and less stressful to play|Objective|
 
 ### 1.2 Basic Survey and requirements
 |Observation from surveys|Requirements |
@@ -38,8 +38,9 @@ _Step 1:Prepare a list of design objectives .
 |03|Machine should be user friendly|
 |04|Machine should be operated easily without any complexity|
 |05|Machine should be entertaining|
+|06.It should be relaxing and less stressful to play|
 ****
-**Problem definition version 1.1**:-  Design a semi automatic gaming machine ,which is able to drop and catch the ball accurately,it should be portable and user friendly.
+**Problem definition version 1.1**:-  Design a semi automatic gaming machine ,which is able to drop and catch the ball accurately,it should be portable and user friendly .It should be relaxing and less stressful to play
 ***
 ### 1.4 Identify Constraints
 _Step 1_:Prepare a design constraints.
@@ -75,16 +76,36 @@ _Step 1:_Prepare a list of design functions.
 |4|Catching of ball|
 |5|Sensing the ball|
 |6|Displaying number of attempts|
-|7|Displaying successful and failed number of attempts|
-|8|Move container in the direction of the ball|
-|9|Stand of the machine should be correct|
-|10|Storing the ball|
-|11|Restoring the ball|
+|07|Storing the ball|
+|08|Restoring the ball|
 ***
-**_Problem definition version 1.3:-_ **Design a semi automatic gaming machine ,which is able to drop and catch the ball accurately,it should be portable and user friendly.Machine must not exceed the size of 400 cubic cm,should be able to catch one ball at a  time,should be able to drop 20 balls per minute,game should continue up to 3 missed attempts,budget to build should not exceed Rs.2000 and it should work accurately and should be lighter in weight.Machine should display no of attempts and should sense the ball and display successful and failed number of attempts.
+**_Problem definition version 1.3:-_ **Design a semi automatic gaming machine ,which is able to drop and catch the ball accurately,it should be portable and user friendly.It should be relaxing and less stressful to play .Machine must not exceed the size of 400 cubic cm,should be able to catch one ball at a  time,should be able to drop 20 balls per minute,game should continue up to 3 missed attempts,budget to build should not exceed Rs.2000 and it should work accurately and should be lighter in weight.Machine should display no of attempts and should sense the ball and display successful and failed number of attempts.
 
 
-![](https://github.com/Q-Division-2019-2020-Even/Team-14)
+
+***
+
+## 2.Conceptual Design And Product Architecture
+### 2.1 Establishing Functions
+     Table 6:List of all identified functions
+
+|Sl no|Functions|
+|-|-|
+|1|Holding the container and the ball|
+|2|Power supply |
+|3|Dropping of ball|
+|4|Catching of ball|
+|5|Sensing the ball|
+|6|Displaying number of attempts|
+|7|Displaying number of successful and failed attempts|
+|8|Move container in the direction of the ball|
+|09|Storing the ball|
+|10|Restoring the ball|
+|11|Game should stop after 3 failed attempts|
+
+
+### 2.2 Function Tree
+
 
 
 
