@@ -109,3 +109,17 @@ _Step 1:_Prepare a list of design functions.
 ![](https://github.com/Q-Division-2019-2020-Even/Team-14/blob/master/Screenshot%20(5).png)
 
 
+Fig 1:Function tree of catching of ball
+
+
+### 2.3 Functional Clustering
+
+
+
+### 2.3.1 Sub Systems Identified
+ 1.Ball handling Unit
+ 2.Container Hanldling Unit
+ 3. Interphase unit.
+ 4.Restoring Unit
+ 
+
