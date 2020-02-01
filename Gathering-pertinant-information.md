@@ -131,12 +131,21 @@ it works on this  Hordern-Richmond pricipal.
 **Table :Information collected by various sources.**
 
 
-|Sl no|Components or Parts used|-|Mechanism/Working principle identified|Links|
-|-|-|-|-|-|
-|-|Electrical |Mechanical|-|-|
-|1.Target Shooting Game|IR sensors , LEDs|Arduino board, Cardboard|Toys start spinning around . If the shooter is turned on when the toy is exactly at the centre then led is switched on making a sound and toy stops spinning provided if the target is reached exactly at the centre.|https://youtu.be/Ttyd7pXrJCE|
-|2.Memory game|Arduino UNO,Resistor,LEDs,Jumper cables|Push buttons,Breadboard|principle of IR receiver|https://youtube.be/XN&a0z1gjsl|
-|3.Generador de cargq automatic machine|Libre con motors(DC),wires,glue,battery,bulb|Wheel,roller|Magnetism|https://youtu.be/ZjWlnk-XgSw|
-|4.single axel duel propeller helicaptor|Metal refill,battery,wires|Thick bicycle spoke,Rollers,Ice cream sticks| Hordern-Richmond pricipal|-|
+|Sl no|Components or Parts used|-|Mechanism/Working principle identified|Links|Cost estimation|
+|-|-|-|-|-|-|
+|-|Electrical |Mechanical|-|-|-|
+|1.Target Shooting Game|IR sensors , LEDs|Arduino board, Cardboard|Toys start spinning around . If the shooter is turned on when the toy is exactly at the centre then led is switched on making a sound and toy stops spinning provided if the target is reached exactly at the centre.|https://youtu.be/Ttyd7pXrJCE|980 Rs|
+|2.Memory game|Arduino UNO,Resistor,LEDs,Jumper cables|Push buttons,Breadboard|principle of IR receiver|https://youtube.be/XN&a0z1gjsl|700 Rs|
+|3.Generador de cargq automatic machine|Libre con motors(DC),wires,glue,battery,bulb|Wheel,roller|Magnetism|https://youtu.be/ZjWlnk-XgSw|690 Rs|
+|4.single axel duel propeller helicaptor|Metal refill,battery,wires|Thick bicycle spoke,Rollers,Ice cream sticks| Hordern-Richmond pricipal|https://youtu.be/auvHifqxYXc|900 Rs|
+
+### References:
+1. https://youtu.be/Ttyd7pXrJCE   //youtube
+2. https://youtube.be/XN&a0z1gjsl  //youtube
+3. https://youtu.be/ZjWlnk-XgSw    //youtube
+4. https://youtu.be/auvHifqxYXc    //youtube
+5. https://i.ytimg.com/vi/auvHifqxYXc/maxresdefault.jpg  //image
+6. https://images-na.ssl-images-amazon.com/images/I/51Y0Yhkru2L._SL1000_.jpg  //image
+7. https://www.electronicsforu.com/wp-contents/uploads/2016/03/E56_shooting-_-efy.png  //image
 
 
