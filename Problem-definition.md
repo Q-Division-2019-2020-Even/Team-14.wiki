@@ -84,4 +84,7 @@ _Step 1:_Prepare a list of design functions.
 **_Problem definition version 1.3:-_ **Design a semi automatic gaming machine ,which is able to drop and catch the ball accurately,it should be portable and user friendly.Machine must not exceed the size of 400 cubic cm,should be able to catch one ball at a  time,should be able to drop 20 balls per minute,game should continue up to 3 missed attempts,budget to build should not exceed Rs.2000 and it should work accurately and should be lighter in weight.Machine should display no of attempts and should sense the ball and display successful and failed number of attempts.
 
 
+![](https://github.com/Q-Division-2019-2020-Even/Team-14)
+
+
 
