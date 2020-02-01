@@ -106,6 +106,6 @@ _Step 1:_Prepare a list of design functions.
 
 ### 2.2 Function Tree
 
-
+![](https://github.com/Q-Division-2019-2020-Even/Team-14/blob/master/Screenshot%20(5).png)
 
 
