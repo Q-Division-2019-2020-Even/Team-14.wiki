@@ -1,3 +1,30 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Team 14
+### Members:
+
+
+|Roll no|Names|USN|
+|-|-|-|
+|1711|Rohini .K. Katti|01fe19bcs291|
+|1756|Sanjana .S. Shettar|01fe19bcs301|
+|1754|Amogh .U. Shet|01fe19bec291|
+|1751|Abhishek S|01fe19bec288|
+
+
+
+
 # Gaming machine.
 A gaming machine is defined by the Gambling Act 2005 as a machine that is designed or adapted for use by individuals to gamble (whether or not it can also be used for other purposes). 
 
