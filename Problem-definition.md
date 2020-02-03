@@ -39,6 +39,7 @@ _Step 1:Prepare a list of design objectives .
 |04|Machine should be operated easily without any complexity|
 |05|Machine should be entertaining|
 |06|It should be relaxing and less stressful to play|
+|07|Stand of the machine should be correct|
 ****
 **Problem definition version 1.1**:-  Design a semi automatic gaming machine ,which is able to drop and catch the ball accurately,it should be portable and user friendly .It should be relaxing and less stressful to play
 ***
@@ -175,6 +176,8 @@ Fig 1:Function tree of catching of ball
 
 ### 2.5.4 Concept 4
 
+
+![](https://github.com/Q-Division-2019-2020-Even/Team-14/blob/master/Screenshot%20(14).png)
 
                              fig 7:Conceptual design 4
 
