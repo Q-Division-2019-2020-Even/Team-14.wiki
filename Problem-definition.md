@@ -41,7 +41,7 @@ _Step 1:Prepare a list of design objectives .
 |06|It should be relaxing and less stressful to play|
 |07|Stand of the machine should be correct|
 ****
-**Problem definition version 1.1**:-  Design a semi automatic gaming machine ,which is able to drop and catch the ball accurately,it should be portable and user friendly .It should be relaxing and less stressful to play
+**Problem definition version 1.1**:-  Design a semi automatic gaming machine ,which is able to drop and catch the ball accurately.It should be portable and user friendly .It should be relaxing and less stressful to play.
 ***
 ### 1.4 Identify Constraints
 _Step 1_:Prepare a design constraints.
@@ -50,7 +50,7 @@ _Step 1_:Prepare a design constraints.
 |sl no|Constraints|
 |-|-|
 |01|Machine should be less weighted|
-|02|Dimensions of machine 450 cubic cm|
+|02|Dimensions of machine should be less the 450 cubic cm|
 |03|Machine should drop at least 20 balls per minute|
 |04|Dimension of ball|
 |05|Maximum three failed attempts are allowed to continue the game|
@@ -59,7 +59,7 @@ _Step 1_:Prepare a design constraints.
 |08|Cost of the machine should be within 2000 Rs|
 
 ***
-**_Problem definition version 1.2_**:-Design a semi automatic gaming machine ,which should be entertaining and which is able to drop and catch the ball accurately,it should be portable and user friendly.Machine must not exceed the size of 400 cubic cm,should be able to catch one ball at a  time,should be able to drop 20 balls per minute,game should continue up to 3 missed attempts,budget to build should not exceed Rs.2000 and it should work accurately and should be lighter in weight.
+**_Problem definition version 1.2_**:-Design a semi automatic gaming machine ,which should be entertaining and which is able to drop and catch the ball accurately,it should be portable and user friendly.Machine must not exceed the size of 400 cubic cm,should be able to catch one ball at a  time,should be able to drop 20 balls per minute,game should continue up to 3 missed attempts,budget to build should not exceed Rs.2000 and it should work accurately and should be light in weight.
 
 
 ***
