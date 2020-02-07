@@ -1,6 +1,6 @@
 ## 2.Conceptual Design And Product Architecture
 ### 2.1 Establishing Functions
-     Table 6:List of all identified functions
+    Table 6:List of all identified functions
 
 |Sl no|Functions|
 |-|-|
@@ -33,13 +33,13 @@ Fig 1:Function tree of catching of ball
 
 ### 2.3.1 Sub Systems Identified
 
-1.Ball handling Unit
+1.Ball handling Unit.
 
-2.Container Hanldling Unit
+2.Container Hanldling Unit.
 
 3.Interphase unit.
 
-4.Restoring Unit
+4.Restoring Unit.
 
 ### 2.4 Establishing Means-Morphological Chart
 
