@@ -69,4 +69,4 @@
 ### 2.6.4 Selected design
 
 
-![](https://github.com/Q-Division-2019-2020-Even/Team-14/blob/master/Screenshot%20(10).png)
+![](https://github.com/Q-Division-2019-2020-Even/Team-14/blob/master/WhatsApp%20Image%202020-02-08%20at%2011.42.39%20AM.jpeg)
