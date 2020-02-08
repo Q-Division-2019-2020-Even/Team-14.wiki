@@ -64,7 +64,8 @@ Fig 1:Function tree of catching of ball
 ### 2.5.1 Concept 1:
 
 
-![](https://github.com/Q-Division-2019-2020-Even/Team-14/blob/master/Screenshot%20(10).png)
+![](https://github.com/Q-Division-2019-2020-Even/Team-14/blob/master/WhatsApp%20Image%202020-02-08%20at%2011.42.39%20AM.jpeg)
+
 
                                  fig 4:Conceptual Design 1
 
