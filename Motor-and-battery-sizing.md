@@ -41,5 +41,14 @@ As the value of Rated Torque is 4.2336 kgcm
 We use 30 rpm dc geared motor.
 
 
-|Sl.no|	Motor type| No.of motors |Torque in kg.cm |	rpm |Current consumption|	Voltage required |
 
+
+
+
+
+
+|Sl.no. |Motor type |No of motors. |Torque in kgcm| rpm | Current consumption | 
+voltage required |
+
+
+|1 |Dc geared motor | 5 | 4.2336 kgcm |	30  |300 mA |12 V |
