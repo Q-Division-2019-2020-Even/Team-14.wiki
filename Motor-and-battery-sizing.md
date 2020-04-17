@@ -1,0 +1,45 @@
+# Motor sizing
+
+* Mass of the shaft(m) = 60 grams = 0.06 kgs
+* Radius of the shaft(r) = 0.8 cm
+* Co efficient of friction between nylon rod and foam sheet = 0.06
+* Factor of safety(f) = 1.5
+* Acceleration due to gravity = 9.8m/s^2 = 980cm/s^2
+* FORCE(F) = W * 0.06
+
+        = m * g * 0.06
+
+        = 0.06 * 980 * 0.06
+
+        = 3.528 N
+
+* TORQUE = F * f * r
+
+         = 3.528 * 1.5 * 0.8 
+                                    
+         =  4.2336 kgcm
+
+
+# Battery Sizing
+
+Maximum current consumed by the dc motor = 300 mA.
+
+
+Baterry capacity = (Maximum current consumption) * (No. of working hours)
+
+                 = (300)*(3)
+                 =900mAH.
+
+
+As we require 5 dc motors,
+
+so ,(5)*(battery capacity)
+
+=(5)*(900)=4500mAH.
+
+As the value of Rated Torque is 4.2336 kgcm 
+We use 30 rpm dc geared motor.
+
+
+|Sl.no|	Motor type| No.of motors |Torque in kg.cm |	rpm |Current consumption|	Voltage required |
+
