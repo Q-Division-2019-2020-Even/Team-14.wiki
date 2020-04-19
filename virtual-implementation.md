@@ -57,4 +57,6 @@
 
 6)30 rpm dc geared motor is used used for the movement of conveyer belt.
 
+7)If we miss the target of passing the ball 3 times ,the game ends and the scores are displayed on LED display and it is indicated by blinking of led.
+
 
