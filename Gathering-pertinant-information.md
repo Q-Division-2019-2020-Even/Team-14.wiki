@@ -20,7 +20,7 @@
 |1711|Rohini .K. Katti|01fe19bcs291|
 |1756|Sanjana .S. Shettar|01fe19bcs301|
 |1754|Amogh .U. Shet|01fe19bec291|
-|1751|Abhishek S|01fe19bec288|
+|1751|Abhishek.S.Sunadholi|01fe19bec290|
 
 
 
