@@ -1,7 +1,6 @@
 # Circuit diagram
 
-![](https://github.com/Q-Division-2019-2020-Even/Team-14/blob/master/WhatsApp%20Image%202020-03-01%20at%205.18.33%20PM.jpeg)
-
+![](https://github.com/Q-Division-2019-2020-Even/Team-14/blob/master/Screenshot_2020-04-19%20Circuit%20Design%20App%20for%20Makers-%20circuito%20io.png)
 
 
 # Flow chart
