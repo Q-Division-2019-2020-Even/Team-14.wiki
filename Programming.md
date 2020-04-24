@@ -74,45 +74,44 @@ void loop()
 
 
 
-## program for rotation of servo motor
+## program for controlling the rotation of  servo motor with the help of IR sensor
+(For opening of slots)
 
-#include<Servo.h>
+
+#include <Servo.h>
+
+
+const int analogInPin = A0; 
+
+int sensorValue = 0;               
+int servoPin = 9;
+
+int i = 0;
 
 Servo servo;
 
-int angle=0;
-
-void setup()
-{
-servo.attach(8);
-
-servo.write(angle);
-
+void setup() {
+ 
+servo.attach(servoPin);
 }
 
-void loop() 
-{
-for(angle=0;angle<180;angle++)
-{
-servo.write(angle);
-
-delay(300);
-
-}
-
-for(angle=180;angle>0;angle--)
-
-{
-servo.write(angle);
-
-delay(300);  //wait for 3 secs
-
-}
+void loop() {
+ 
+  sensorValue = analogRead(analogInPin);           
+ 
+  if(sensorValue < 600){
+    for (int i = 0; i<=180; i++){
+    servo.write(i);
+    delay(10);
+   }
+  }
+  servo.write(i); 
+                     
 }
 
 
 ## Program of IR sensor
-
+(Sensor placed on conveyer senses the ball)
 
 int IRSensor = 2; // connect ir sensor to arduino pin 2
 
