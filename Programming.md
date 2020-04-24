@@ -99,12 +99,20 @@ void loop() {
  
   sensorValue = analogRead(analogInPin);           
  
-  if(sensorValue < 600){
-    for (int i = 0; i<=180; i++){
+  if(sensorValue < 600)
+
+{
+    for (int i = 0; i<=180; i++)
+
+{
     servo.write(i);
+
     delay(10);
+
    }
+
   }
+
   servo.write(i); 
                      
 }
