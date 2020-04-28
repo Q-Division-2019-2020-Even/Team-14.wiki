@@ -77,44 +77,96 @@ void loop()
 ## program for controlling the rotation of  servo motor with the help of IR sensor
 (For opening of slots)
 
+// Include the Servo library 
+#include <Servo.h> 
+// Declare the Servo pin 
+// Create a servo object 
+Servo Servo1; 
+Servo Servo2;
+Servo Servo3;
 
-#include <Servo.h>
+int r=7;
+int g=6;
+int b=5;
 
-
-const int analogInPin = A0; 
-
-int sensorValue = 0;               
-int servoPin = 9;
-
-int i = 0;
-
-Servo servo;
-
-void setup() {
- 
-servo.attach(servoPin);
+void setup() { 
+   // We need to attach the servo to the used pin number 
+   Servo1.attach(9); 
+  Servo2.attach(10);
+  Servo3.attach(11);
+  pinMode(r,INPUT);
+  pinMode(g,INPUT);
+  pinMode(b,INPUT);
+  Serial.begin(9600);
 }
-
-void loop() {
- 
-  sensorValue = analogRead(analogInPin);           
- 
-  if(sensorValue < 600)
-
-{
-    for (int i = 0; i<=180; i++)
-
-{
-    servo.write(i);
-
-    delay(10);
-
-   }
-
-  }
-
-  servo.write(i); 
-                     
+void loop(){ 
+  Serial.println("enter the value for ir sensor 1:");
+  delay(6000);
+  r=Serial.read();
+  Serial.println(r);
+  delay(6000);
+  Serial.println("enter the value for ir sensor 2:");
+  delay(6000);
+  g=Serial.read();
+  Serial.println(r);
+  delay(6000);
+  Serial.println("enter the value for ir sensor 3:");
+  delay(6000);
+  b=Serial.read();
+  Serial.println(r);
+  delay(6000);
+  
+  if((r==1)&&(g==0)&&(b==0))
+  {
+    for(int i=0;i<=90;i++)
+    {
+      Servo1.write(i);
+      delay(1000);
+    }
+  }
+  else if((r==0)&&(g==0)&&(b==0))
+  {
+    for(int i=90;i<=180;i++)
+    {
+      Servo1.write(i);
+      delay(1000);
+    }
+  }
+  
+ else if((r==0)&&(g==1)&&(b==0))
+  {
+    for(int i=0;i<=90;i++)
+    {
+      Servo2.write(i);
+      delay(1000);
+    }
+  }
+  else if((r==0)&&(g==0)&&(b==0))
+  {
+    for(int i=90;i<=180;i++)
+    {
+      Servo2.write(i);
+      delay(1000);
+    }
+  }
+  else if((r==0)&&(g==0)&&(b==0))
+  {
+    for(int i=0;i<=90;i++)
+    {
+      Servo3.write(i);
+      delay(1000);
+    }
+  }
+  
+  else if((r==0)&&(g==0)&&(b==0))
+  {
+    for(int i=90;i<=180;i++)
+    {
+      Servo3.write(i);
+      delay(1000);
+    }
+  }
+  
 }
 
 
